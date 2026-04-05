@@ -1,0 +1,42 @@
+{
+  "id": "tamil_welcome",
+  "label": "Tamil welcome",
+  "version": 1,
+  "background": "background.png",
+  "texts": [
+    {
+      "text": "வணக்கம்",
+      "position": { "dx": 36, "dy": 56 },
+      "fontSize": 36,
+      "color": "#4E342E",
+      "fontFamilyKey": "notoSerifTamil",
+      "shadowEnabled": true,
+      "shadowColor": "#40FFFFFF",
+      "shadowBlur": 8,
+      "shadowOffset": { "dx": 0, "dy": 2 }
+    },
+    {
+      "text": "உங்கள் செய்தி இங்கே",
+      "position": { "dx": 36, "dy": 128 },
+      "fontSize": 22,
+      "color": "#5D4037",
+      "fontFamilyKey": "notoSansTamil"
+    }
+  ],
+  "stickers": [
+    {
+      "asset": "decoration.png",
+      "label": "Accent",
+      "position": { "dx": 220, "dy": 320 },
+      "width": 100,
+      "height": 100,
+      "rotation": 0.12,
+      "opacity": 0.95
+    }
+  ],
+  "layerOrder": [
+    { "kind": "sticker", "index": 0 },
+    { "kind": "text", "index": 0 },
+    { "kind": "text", "index": 1 }
+  ]
+}
